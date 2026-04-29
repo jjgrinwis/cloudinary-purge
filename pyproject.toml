@@ -1,0 +1,9 @@
+[project]
+name = "cloudinary-purge"
+version = "0.1.0"
+description = "sample python script to delete content based on public_id"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cloudinary>=1.44.2",
+]
