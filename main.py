@@ -13,9 +13,8 @@ cloudinary.config(
     api_secret=os.environ["CLOUDINARY_API_SECRET"],
 )
 
-PUBLIC_IDS = [
-    "rabo/m/6f2a9ec341205b35/original/Video-PB-Haal-meer-uit-je-eigen-vermogen"
-]
+# example public_id: "demo/m/6f2a9ec341205b35/original/video"
+PUBLIC_IDS = ["demo/m/6f2a9ec341205b35/original/video"]
 
 # Cloudinary allows up to 100 public_ids per delete call
 BATCH_SIZE = 100
